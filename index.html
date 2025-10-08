@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Teste de Formulario</title>
+</head>
+<body>
+    <article>
+        <section>
+            <h1> Casa do Zé Marmitaria </h1>
+            <h2>Faça seu pedido!</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Informações de Contato</legend>
+
+                    <label class="contato">Digite seu Nome
+                        <input type="text" name="name" id="nome" placeholder="Nome" size="15" pattern="[A-Z a-z]+" required>
+                    </label>
+
+                    <label class="contato">Digite seu Endereço
+                        <input type="text" name="endereco" id="endereco" placeholder="Avenida,Rua,Bairro" required>
+                        <input type="number" id="numero" placeholder="Numero,Apartamento,Bloco" size="4" required>
+                    </label>
+
+                    <label class="contato">Digite seu Contato
+                        <input type="tel" name="telefone" id="tel" pattern="\(\d{2}\)\s?\d{4,5}-\d{4}" placeholder="(19) 1234-5678" required>
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tipo de Marmita</legend>
+                    
+                    <div class="marmitas">
+                        <label>
+                            <input type="radio" name="tamanho" value="PP" required> <abbr title="Arroz/Feijao 1 Mistura 1 Acompanhamento">Marmita PP</abbr> 
+                        </label>
+
+                        <label>
+                            <input type="radio" name="tamanho" value="P"> <abbr title="Arroz/Feijao 1 Mistura 2 Acompanhamento">Marmita P</abbr>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="tamanho" value="M"> <abbr title="Arroz/Feijao 2 Mistura 2 Acompanhamento">Marmita M</abbr> 
+                        </label>
+
+                        <label>
+                            <input type="radio" name="tamanho" value="G"> <abbr title="Arroz/Feijao 3 Mistura 2 Acompanhamento">Marmita G</abbr> 
+                        </label>
+
+                        <label>
+                            <input type="radio" name="tamanho" value="Marmita do Dia"> <abbr title="Arroz/Feijao 2 Mistura 2 Acompanhamento Escolhidos pelo Cheff">Marmita do Dia</abbr> 
+                        </label>
+
+                        <label>
+                            <input type="radio" name="tamanho" value="Super G"> <abbr title="Arroz/Feijao 3 Mistura 2 Acompanhamentos TUDO SEPARADO!">Super G</abbr> 
+                        </label>
+
+                        <label>
+                            <input type="radio" name="tamanho" value="Executiva"> <abbr title="Todo o Cardapio do Dia">Marmita Executiva</abbr> 
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="opcoes">
+                    <fieldset class="peq">
+                        <legend>Opções de Envio</legend>
+                            <label>
+                                <input type="radio" name="env" id="retirada" value="retirada" required>Retirada
+                            </label>
+
+                            <label>
+                                <input type="radio" name="env" id="entrega" value="entrega">Entrega
+                            </label>
+
+                    </fieldset>
+
+                    <fieldset class="peq">
+                        <legend>Forma de Pagamento</legend>
+                            <label>
+                                <select name="pagamento" id="pag" required>
+                                    <option value="Debito">Débito</option>
+                                    <option value="Credito">Crédito</option>
+                                    <option value="Pix">Pix</option>
+                                    <option value="Dinheiro">Dinheiro</option>
+                                    <option value="Voucher">Voucher</option>
+                                </select>
+                            </label>
+                    </fieldset>
+                </div>
+
+                <input type="button" value="Enviar Pedido" class="botao">
+            </form>
+        </section>
+    </article>
+</body>
+</html>
